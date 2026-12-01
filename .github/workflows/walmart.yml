@@ -1,0 +1,51 @@
+name: Walmart deals refresh
+
+on:
+  schedule:
+    - cron: "0 11 */2 * *"   # ~6am ET in winter; use "0 10 */2 * *" during daylight time
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deals-json
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Playwright
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Scrape Walmart and merge into deals.json
+        run: python scripts/walmart_scan.py
+
+      - name: Commit and push if changed
+        env:
+          # Set both under Settings > Secrets and variables > Actions > Variables.
+          # Vercel only deploys commits from an authorized author on this repo.
+          GIT_NAME: ${{ vars.GIT_AUTHOR_NAME }}
+          GIT_EMAIL: ${{ vars.GIT_AUTHOR_EMAIL }}
+        run: |
+          if [ -z "$GIT_NAME" ] || [ -z "$GIT_EMAIL" ]; then
+            echo "Set repo variables GIT_AUTHOR_NAME and GIT_AUTHOR_EMAIL first."; exit 1
+          fi
+          git config user.name "$GIT_NAME"
+          git config user.email "$GIT_EMAIL"
+          git add deals.json
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          N=$(python -c "import json;print(sum(1 for d in json.load(open('deals.json'))['deals'] if d['store']=='Walmart'))")
+          git commit -m "Walmart refresh $(date -u +%F) — ${N} deals"
+          git pull --rebase origin main
+          git push
