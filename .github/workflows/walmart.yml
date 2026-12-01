@@ -1,8 +1,8 @@
 name: Walmart deals refresh
 
 on:
-  schedule:
-    - cron: "0 11 */2 * *"   # ~6am ET in winter; use "0 10 */2 * *" during daylight time
+  # Schedule removed: Walmart blocks GitHub runner IPs, so the refresh runs
+  # from the laptop scheduled task instead. Manual runs only.
   workflow_dispatch: {}
 
 permissions:
