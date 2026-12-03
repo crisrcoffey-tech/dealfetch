@@ -1,34 +1,50 @@
 {
- "weekOf": "November 26 – December 2, 2026",
- "lastUpdated": "2026-11-26T17:30:00Z",
- "totalDeals": 400,
+ "weekOf": "December 3 – December 9, 2026",
+ "lastUpdated": "2026-12-03T13:51:34Z",
+ "totalDeals": 715,
  "store": "Zephyr Commons, Zephyrhills, FL 33541",
- "note": "categories hold watchlist matches only; totalDeals = unique deal cards valid through 12/2 (791 cards parsed incl. prior week ending 11/26)",
+ "note": "categories hold watchlist matches only; totalDeals = unique deal cards in the 12/3-12/9 ad",
  "categories": {
   "Wine": [
    {
-    "name": "Academia Cabernet Sauvignon Wine",
+    "name": "Clay Shannon Cabernet Sauvignon Wine",
     "category": "Beer & Wine",
-    "deal": "Buy 1 Get 1 Free",
-    "details": "of equal or lesser price",
-    "savings": "Save Up To $25.99",
-    "valid": "11/26 - 12/2"
+    "deal": "BOGO",
+    "details": "Buy 1 Get 1 Free of equal or lesser price",
+    "savings": "Save Up To $20.79",
+    "valid": "12/3 - 12/9"
    },
    {
-    "name": "Clay Creek Cabernet Sauvignon Wine",
+    "name": "Kim Crawford Prosecco Wine",
     "category": "Beer & Wine",
-    "deal": "Buy 1 Get 1 Free",
-    "details": "of equal or lesser price",
-    "savings": "Save Up To $18.79",
-    "valid": "11/26 - 12/2"
+    "deal": "BOGO",
+    "details": "Buy 1 Get 1 Free of equal or lesser price",
+    "savings": "Save Up To $16.46",
+    "valid": "12/3 - 12/9"
    },
    {
-    "name": "Maison de Madeleine Brut Wine",
+    "name": "Made by James Cabernet Sauvignon Wine",
     "category": "Beer & Wine",
-    "deal": "Buy 1 Get 1 Free",
-    "details": "of equal or lesser price",
-    "savings": "Save Up To $16.99",
-    "valid": "11/26 - 12/2"
+    "deal": "BOGO",
+    "details": "Buy 1 Get 1 Free of equal or lesser price",
+    "savings": "Save Up To $21.79",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Mesmerize Rosé Wine",
+    "category": "Beer & Wine",
+    "deal": "BOGO",
+    "details": "Buy 1 Get 1 Free of equal or lesser price",
+    "savings": "Save Up To $21.79",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Ventriloquist Cabernet Sauvignon Wine",
+    "category": "Beer & Wine",
+    "deal": "BOGO",
+    "details": "Buy 1 Get 1 Free of equal or lesser price",
+    "savings": "Save Up To $28.99",
+    "valid": "12/3 - 12/9"
    },
    {
     "name": "Bartenura Moscato D'Asti Wine",
@@ -36,81 +52,217 @@
     "deal": "$12.99",
     "details": "750-mL bot. (Other 750-mL or 4-pk. 250-mL Varieties Also on Sale, See Store for Details)",
     "savings": "Save Up To $2.50",
-    "valid": "11/26 - 12/2"
+    "valid": "12/3 - 12/9"
    },
    {
-    "name": "Black Box Cabernet Sauvignon Wine",
+    "name": "Coastal Vibes Sauvignon Blanc Wine",
     "category": "Beer & Wine",
-    "deal": "$18.99",
+    "deal": "2 for $12.00",
+    "details": "750-mL bot. (Other 750-mL Varieties Also on Sale, See Store for Details) (Excluding Brut)",
+    "savings": "Save Up To $2.38 on 2",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Opera Prima Wine",
+    "category": "Beer & Wine",
+    "deal": "$6.99",
+    "details": "Mimosa, 750-mL bot. (Other 750-mL Varieties Also on Sale, See Store for Details)",
+    "savings": "Save Up To $2.30",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Sunscape Pinot Grigio Wine",
+    "category": "Beer & Wine",
+    "deal": "$16.99",
     "details": "3-L box (Other 3-L Varieties Also on Sale, See Store for Details)",
-    "savings": "Save Up To $3.30",
-    "valid": "11/26 - 12/2"
+    "savings": "Save Up To $2.80",
+    "valid": "12/3 - 12/9"
    },
    {
-    "name": "Black Box Wine",
+    "name": "13 Rams Cabernet Sauvignon Wine",
     "category": "Beer & Wine",
-    "deal": "2/$9.00",
-    "details": "500-mL box",
-    "savings": "",
-    "valid": "11/26 - 12/2"
+    "deal": "$12.99",
+    "details": "Or Red Blend or Pinot Noir, 750-mL bot.",
+    "savings": "Save Up To $7.00",
+    "valid": "12/3 - 12/9"
    },
    {
-    "name": "Charles Krug Cabernet Sauvignon Wine",
+    "name": "Bonanza California Cabernet Sauvignon Wine",
     "category": "Beer & Wine",
-    "deal": "$28.99",
+    "deal": "$17.99",
+    "details": "Or Chardonnay Lot 1; or Mer Soleil Chardonnay Wine, 750-mL bot.",
+    "savings": "Save Up To $1.00",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Coastal Vibes Wine",
+    "category": "Beer & Wine",
+    "deal": "$9.99",
+    "details": "Brut, 750-mL bot.",
+    "savings": "Save Up To $2.40",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Decoy Cabernet Sauvignon Wine",
+    "category": "Beer & Wine",
+    "deal": "$15.99",
+    "details": "750-mL bot. (Other 750-mL Varieties Also on Sale, See Store for Details)",
+    "savings": "Save Up To $9.00",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Francis Coppola Diamond Collection Wine",
+    "category": "Beer & Wine",
+    "deal": "$11.99",
+    "details": "Claret, 750-mL bot. (Other 750-mL Varieties Also on Sale, See Store for Details)",
+    "savings": "Save Up To $2.40",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Hampton Water Rosé Wine",
+    "category": "Beer & Wine",
+    "deal": "$16.99",
     "details": "750-mL bot.",
     "savings": "",
-    "valid": "11/26 - 12/2"
+    "valid": "12/3 - 12/9"
    },
    {
-    "name": "Kendall-Jackson Cabernet Sauvignon Wine",
-    "category": "Beer & Wine",
-    "deal": "$14.99",
-    "details": "750-mL bot.",
-    "savings": "",
-    "valid": "11/26 - 12/2"
-   },
-   {
-    "name": "Kendall-Jackson Chardonnay Wine",
+    "name": "Josh Cellars Cabernet Sauvignon Wine",
     "category": "Beer & Wine",
     "deal": "$10.99",
-    "details": "Vintner's Reserve, 750-mL bot. (Other 750-mL Varieties on Sale, See Store for Details)",
-    "savings": "Surprisingly Low Price",
-    "valid": "11/26 - 12/2"
+    "details": "750-mL bot. (Other 750-mL Varieties Also on Sale, See Store for Details) surprisingly low price",
+    "savings": "",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Josh Cellars North Coast Reserve Cabernet Sauvignon Wine",
+    "category": "Beer & Wine",
+    "deal": "$16.99",
+    "details": "750-mL bot.",
+    "savings": "",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "La Crema Monterey Pinot Noir Wine",
+    "category": "Beer & Wine",
+    "deal": "$14.99",
+    "details": "750-mL bot. (Other 750-mL Varieties Also on Sale, See Store for Details)",
+    "savings": "Save Up To $3.00",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "La Crema Sonoma Coast Chardonnay Wine",
+    "category": "Beer & Wine",
+    "deal": "$15.99",
+    "details": "Or Sonoma County Sauvignon Blanc, 750-mL bot. surprisingly low price",
+    "savings": "",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Mionetto Prosecco Brut Wine",
+    "category": "Beer & Wine",
+    "deal": "$12.49",
+    "details": "Or Prosecco Rosé or Alcohol-Removed Sparkling Wine, 750-mL bot. surprisingly low price",
+    "savings": "",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Oyster Bay Sauvignon Blanc Wine",
+    "category": "Beer & Wine",
+    "deal": "$11.99",
+    "details": "Or Pinot Grigio or Chardonnay, 750-mL bot. surprisingly low price",
+    "savings": "",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Santa Margherita Pinot Grigio Wine",
+    "category": "Beer & Wine",
+    "deal": "$24.99",
+    "details": "Or Chianti Classico, 750-mL bot. surprisingly low price",
+    "savings": "",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Sonoma-Cutrer Sonoma Coast Chardonnay Wine",
+    "category": "Beer & Wine",
+    "deal": "$20.99",
+    "details": "750-mL bot.",
+    "savings": "Save Up To $1.50",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Sutter Home Wine",
+    "category": "Beer & Wine",
+    "deal": "$6.49",
+    "details": "4-pk. 187-mL bot.",
+    "savings": "",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Sutter Home Chardonnay Wine",
+    "category": "Beer & Wine",
+    "deal": "$8.99",
+    "details": "1.5-L bot. (Other 1.5-L Varieties Also on Sale, See Store for Details) surprisingly low price",
+    "savings": "",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Veuve Clicquot Brut Champagne",
+    "category": "Beer & Wine",
+    "deal": "$55.99",
+    "details": "750-mL bot.",
+    "savings": "Save Up To $7.00",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Whitehaven Marlborough Sauvignon Blanc Wine",
+    "category": "Beer & Wine",
+    "deal": "$15.99",
+    "details": "750-mL bot.",
+    "savings": "Save Up To $5.00",
+    "valid": "12/3 - 12/9"
    }
   ],
   "Beer": [
    {
-    "name": "6-Pack Terrapin Beer Co. Beer",
+    "name": "6-Pack Victory Brewing Co. Beer",
     "category": "Beer & Wine",
-    "deal": "Buy 1 Get 1 Free",
-    "details": "of equal or lesser price",
-    "savings": "Save Up To $13.99",
-    "valid": "11/26 - 12/2"
+    "deal": "BOGO",
+    "details": "Buy 1 Get 1 Free of equal or lesser price",
+    "savings": "Save Up To $13.59",
+    "valid": "12/3 - 12/9"
    },
    {
-    "name": "18-Pack Busch Light Beer",
+    "name": "18-Pack Bud Light Beer",
     "category": "Beer & Wine",
-    "deal": "$15.49",
-    "details": "Or Natural Light, 12-oz can",
-    "savings": "",
-    "valid": "11/26 - 12/2"
+    "deal": "$17.99",
+    "details": "12-oz can or bot.",
+    "savings": "Save Up To $6.80",
+    "valid": "12/3 - 12/9"
    },
    {
-    "name": "18-Pack Heineken Lager",
-    "category": "Beer & Wine",
-    "deal": "$26.99",
-    "details": "12-oz bot.",
-    "savings": "",
-    "valid": "11/26 - 12/2"
-   },
-   {
-    "name": "8-Pack High Noon Vodka Seltzer",
+    "name": "12-Pack Blue Moon Beer",
     "category": "Beer & Wine",
     "deal": "$19.99",
-    "details": "355-mL can",
+    "details": "Or Leinenkugel's Brewing Co., 12-oz can or bot.",
+    "savings": "Save Up To $1.00",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "18-Pack Busch Light or Natural Light Beer",
+    "category": "Beer & Wine",
+    "deal": "$15.49",
+    "details": "12-oz can",
     "savings": "",
-    "valid": "11/26 - 12/2"
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "12-Pack Dos Equis Lager Especial",
+    "category": "Beer & Wine",
+    "deal": "$17.49",
+    "details": "12-oz bot.",
+    "savings": "",
+    "valid": "12/3 - 12/9"
    },
    {
     "name": "12-Pack Michelob Ultra Beer",
@@ -118,53 +270,132 @@
     "deal": "$14.99",
     "details": "12-oz can or bot. (Excluding Ultra Pure Gold, Infusions, and Amber Max)",
     "savings": "Save Up To $2.40",
-    "valid": "11/26 - 12/2"
+    "valid": "12/3 - 12/9"
    },
    {
-    "name": "15-Pack Miller Lite or Coors Light Beer",
+    "name": "18-Pack Miller Lite Beer",
     "category": "Beer & Wine",
-    "deal": "$18.99",
-    "details": "16-oz bot.",
+    "deal": "$17.99",
+    "details": "Or Coors Light, 12-oz can",
     "savings": "",
-    "valid": "11/26 - 12/2"
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "12-Pack New Belgium Beer",
+    "category": "Beer & Wine",
+    "deal": "$19.99",
+    "details": "12-oz can or bot.",
+    "savings": "Save Up To $1.80",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "12-Pack Pacifico Clara Beer",
+    "category": "Beer & Wine",
+    "deal": "$16.99",
+    "details": "12-oz bot.",
+    "savings": "Save Up To $2.50",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "12-Pack Peroni Nastro Azzurro Beer",
+    "category": "Beer & Wine",
+    "deal": "$17.99",
+    "details": "12-oz bot.",
+    "savings": "Save Up To $2.50",
+    "valid": "12/3 - 12/9"
    },
    {
     "name": "12-Pack Sierra Nevada Brewing Co. Beer",
     "category": "Beer & Wine",
     "deal": "$18.99",
     "details": "12-oz can or bot.",
-    "savings": "",
-    "valid": "11/26 - 12/2"
+    "savings": "Save Up To $3.00",
+    "valid": "12/3 - 12/9"
    },
    {
-    "name": "12-Pack Truly Hard Seltzer",
+    "name": "12-Pack Stella Artois Lager",
+    "category": "Beer & Wine",
+    "deal": "$18.49",
+    "details": "11.2-oz bot.",
+    "savings": "Save Up To $1.50",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "12-Pack Sweetwater Brewing Company Beer",
     "category": "Beer & Wine",
     "deal": "$18.99",
-    "details": "Berry, Lemonade, Punch, or Unruly, 12-oz can",
+    "details": "12-oz can or bot.",
     "savings": "",
-    "valid": "11/26 - 12/2"
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "12-Pack Twisted Tea Hard Iced Tea",
+    "category": "Beer & Wine",
+    "deal": "$18.99",
+    "details": "Malt Beverage, 12-oz can",
+    "savings": "",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "12-Pack Yuengling Traditional Lager",
+    "category": "Beer & Wine",
+    "deal": "$13.99",
+    "details": "Or Light Lager or Flight Beer, 12-oz can or bot.",
+    "savings": "Save Up To $1.00",
+    "valid": "12/3 - 12/9"
    }
   ],
-  "Pork Tenderloin": [],
+  "Pork Tenderloin": [
+   {
+    "name": "Smithfield Marinated Pork Tenderloin",
+    "category": "Meat",
+    "deal": "$6.99",
+    "details": "Or Loin Filet, 19.2 or 23-oz pkg.",
+    "savings": "Save Up To $2.80",
+    "valid": "12/3 - 12/9"
+   }
+  ],
   "Pork Shoulder": [],
-  "Old El Paso Taco Shells": [],
+  "Old El Paso Taco Shells": [
+   {
+    "name": "Old El Paso Taco Shells",
+    "category": "Grocery",
+    "deal": "BOGO",
+    "details": "Buy 1 Get 1 Free of equal or lesser price",
+    "savings": "Save Up To $5.15",
+    "valid": "12/3 - 12/9"
+   }
+  ],
   "Albanese Gummies": [],
   "Gluten-Free": [
    {
-    "name": "General Mills Cheerios Cereal",
+    "name": "Katz Gluten Free Rugelech",
+    "category": "Frozen Food",
+    "deal": "BOGO",
+    "details": "Buy 1 Get 1 Free of equal or lesser price",
+    "savings": "Save Up To $5.59",
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Catalina Crunch Protein Snack Mix",
     "category": "Grocery",
-    "deal": "Buy 1 Get 1 Free",
-    "details": "of equal or lesser price (Cheerios are labeled gluten-free)",
+    "deal": "BOGO",
+    "details": "Buy 1 Get 1 Free of equal or lesser price",
     "savings": "",
-    "valid": "11/26 - 12/2"
+    "valid": "12/3 - 12/9"
+   },
+   {
+    "name": "Catalina Crunch Cereal",
+    "category": "Grocery",
+    "deal": "BOGO",
+    "details": "Buy 1 Get 1 Free of equal or lesser price",
+    "savings": "Save Up To $8.25",
+    "valid": "12/3 - 12/9"
    }
   ]
  },
  "notFound": [
-  "Pork tenderloins",
-  "Pork shoulder",
-  "Old El Paso taco shells",
-  "Albanese gummies",
-  "Gluten-free pizzas"
+  "Pork Shoulder",
+  "Albanese Gummies"
  ]
 }
